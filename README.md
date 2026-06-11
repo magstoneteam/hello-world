@@ -10,7 +10,7 @@ Run the script:
 python greet.py
 ```
 
-## Fetures
+## Features
 
 - Greets the user by name
 - Prints the current date
